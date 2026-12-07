@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:54:56Z",
+  "updatedAt": "2026-12-07T13:24:36Z",
   "campaigns": [
     {
       "id": "verified-bankkart-genc-bein-connect-2026",
@@ -133,20 +133,6 @@
       "status": "active"
     },
     {
-      "id": "114976e7b2ffeca5",
-      "title": "İncele",
-      "provider": "Türk Telekom",
-      "services": [
-        "netflix"
-      ],
-      "price": "Koşulları incele",
-      "description": "Netflix Prime Tarifelerine gelenler 12 ay geçerli hediye Tivibu GO’nun tadını doya doya çıkarıyor!",
-      "badge": "Resmî kaynak",
-      "sourceUrl": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi",
-      "endDate": "2027-12-31",
-      "status": "active"
-    },
-    {
       "id": "verified-vodafone-amazon-prime",
       "title": "Amazon Prime üyeliğiniz ilk 3 ay Vodafone'dan",
       "provider": "Vodafone",
@@ -160,20 +146,6 @@
       "endDate": null,
       "status": "active",
       "curation": "verified"
-    },
-    {
-      "id": "48e6fdb8989460ff",
-      "title": "Amazon Prime üyeliğiniz ilk 3 ay Vodafone’dan! | Vodafone",
-      "provider": "Vodafone",
-      "services": [
-        "amazon prime"
-      ],
-      "price": "Koşulları incele",
-      "description": "3 ay Amazon Prime üyeliği Vodafone&#039;dan kampanyasının detayları için tıklayınız....",
-      "badge": "Resmî kaynak",
-      "sourceUrl": "https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
-      "endDate": null,
-      "status": "active"
     }
   ]
 }
