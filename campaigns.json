@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:04:06Z",
+  "updatedAt": "2026-12-16T14:22:46Z",
   "campaigns": [
     {
       "id": "verified-bankkart-genc-bein-connect-2026",
@@ -32,6 +32,34 @@
       "endDate": "2026-08-03",
       "status": "active",
       "curation": "verified"
+    },
+    {
+      "id": "782a79a23ab17951",
+      "title": "Amazon Prime üyeliğiniz Maximiles Black’ten! | Maximum",
+      "provider": "Maximum",
+      "services": [
+        "amazon prime"
+      ],
+      "price": "Koşulları incele",
+      "description": "",
+      "badge": "Resmî kaynak",
+      "sourceUrl": "https://www.maximum.com.tr/kampanyalar/amazon-prime-uyeliginiz-maximiles-blackten",
+      "endDate": null,
+      "status": "active"
+    },
+    {
+      "id": "1a8d735dc8ab4cdd",
+      "title": "Maximum Amazon Prime kampanyası",
+      "provider": "Maximum",
+      "services": [
+        "amazon prime"
+      ],
+      "price": "Koşulları incele",
+      "description": "Güncel koşullar için resmî kampanya sayfasını inceleyin.",
+      "badge": "Resmî kaynak",
+      "sourceUrl": "https://www.maximum.com.tr/kampanyalar/dijital-odeme-yontemleri-ile-amazon-prime-uyeligi-ayricaligi",
+      "endDate": null,
+      "status": "active"
     },
     {
       "id": "verified-maximum-amazon-prime-2026",
