@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:31:33Z",
+  "updatedAt": "2026-12-26T09:58:55Z",
   "campaigns": [
     {
       "id": "verified-bankkart-genc-bein-connect-2026",
@@ -147,6 +147,20 @@
       "status": "active"
     },
     {
+      "id": "cd749bc14fb8cf89",
+      "title": "3 Ay Amazon Prime Üyeliği Vodafone&#039;dan | Vodafone",
+      "provider": "Vodafone",
+      "services": [
+        "amazon prime"
+      ],
+      "price": "Koşulları incele",
+      "description": "3 ay Amazon Prime üyeliği Vodafone&#039;dan kampanyasının detayları için tıklayınız....",
+      "badge": "Resmî kaynak",
+      "sourceUrl": "https://www.vodafone.com.tr/kampanyalar/3-ay-amazon-prime-uyeligi-vodafonedan",
+      "endDate": null,
+      "status": "active"
+    },
+    {
       "id": "verified-vodafone-amazon-prime",
       "title": "Amazon Prime üyeliğiniz ilk 3 ay Vodafone'dan",
       "provider": "Vodafone",
@@ -160,20 +174,6 @@
       "endDate": null,
       "status": "active",
       "curation": "verified"
-    },
-    {
-      "id": "48e6fdb8989460ff",
-      "title": "Amazon Prime üyeliğiniz ilk 3 ay Vodafone’dan! | Vodafone",
-      "provider": "Vodafone",
-      "services": [
-        "amazon prime"
-      ],
-      "price": "Koşulları incele",
-      "description": "3 ay Amazon Prime üyeliği Vodafone&#039;dan kampanyasının detayları için tıklayınız....",
-      "badge": "Resmî kaynak",
-      "sourceUrl": "https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
-      "endDate": null,
-      "status": "active"
     }
   ]
 }
